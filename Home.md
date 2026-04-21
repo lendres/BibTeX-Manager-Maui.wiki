@@ -17,6 +17,6 @@ Third-party bibliography entries are often structured in odd or inconsistent way
 ## Organization
 _BibTeX Manager_ includes features to keep bibliography entries and files ordered.  Think of it as your personal OCD relief assistant.
 
-# What _BibTex Manager_ Is Not
+# What _BibTeX Manager_ Is Not
 It is not a generalized full-feature reference/research manager.  If you are looking for one of those, consider Jabref.  It is a full-featured manager that includes algorithms for common cleanup issues.
 https://www.jabref.org/
